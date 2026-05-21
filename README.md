@@ -62,18 +62,6 @@ AI-powered email automation with personalization
 
 ---
 
-### 💼 Services & Rates
-
-| Service | Starting Price |
-|---------|----------------|
-| AI Chatbots | $2,000 - $10,000 |
-| Lead Qualification | $2,500 - $5,000 |
-| Email Automation | $1,000 - $3,000 |
-| Voice Agents | $5,000 - $20,000 |
-| Hourly Consulting | $35-50/hour |
-
----
-
 ### 📫 Contact
 
 - 📧 **Email:** your.email@example.com
